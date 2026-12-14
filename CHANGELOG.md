@@ -9,6 +9,10 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## [Unreleased]
 
+### Changed
+
+- **Breaking:** the `azure` feature now uses `armature-azure` 0.6, because 0.5 does not compile with any Azure feature enabled. `AzureBlobStorage::from_azure_services` takes an `armature_azure::AzureServices`, so callers need `armature-azure` 0.6 too.
+
 ## [0.6.0] - 2026-12-04
 
 ### Changed
